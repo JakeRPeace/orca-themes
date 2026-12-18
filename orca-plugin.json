@@ -2,10 +2,10 @@
   "manifestVersion": 2,
   "id": "saltbloom",
   "publisher": "jakerpeace",
-  "name": "Saltbloom",
-  "version": "1.0.0",
+  "name": "Orca Themes by Jake Peace",
+  "version": "1.1.0",
   "execution": "data",
-  "description": "Deep tidal greens and sun-warmed paper, with apricot, sage and orchid syntax. Paired light and dark app and terminal themes.",
+  "description": "Saltbloom pairs tidal blue with apricot. Fernwake pairs deep pine with moss and amber. Both include light and dark app, syntax and terminal palettes.",
   "engines": {
     "orca": ">=1.4.245"
   },
@@ -20,6 +20,16 @@
         "id": "saltbloom-light",
         "title": "Saltbloom Light",
         "path": "themes/saltbloom-light.json"
+      },
+      {
+        "id": "fernwake-dark",
+        "title": "Fernwake Dark",
+        "path": "themes/fernwake-dark.json"
+      },
+      {
+        "id": "fernwake-light",
+        "title": "Fernwake Light",
+        "path": "themes/fernwake-light.json"
       }
     ],
     "terminalThemes": [
@@ -32,6 +42,16 @@
         "id": "saltbloom-light",
         "title": "Saltbloom Light",
         "path": "terminal/saltbloom-light.json"
+      },
+      {
+        "id": "fernwake-dark",
+        "title": "Fernwake Dark",
+        "path": "terminal/fernwake-dark.json"
+      },
+      {
+        "id": "fernwake-light",
+        "title": "Fernwake Light",
+        "path": "terminal/fernwake-light.json"
       }
     ]
   },
@@ -40,5 +60,11 @@
     "path": "images/cover.png",
     "alt": "Saltbloom in dark and light modes with matching code and terminal samples"
   },
-  "repository": "https://github.com/JakeRPeace/saltbloom"
+  "repository": "https://github.com/JakeRPeace/orca-themes",
+  "screenshots": [
+    {
+      "path": "images/fernwake.png",
+      "alt": "Fernwake in dark and light modes with matching code and terminal samples"
+    }
+  ]
 }

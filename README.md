@@ -1,35 +1,40 @@
-# Saltbloom
+# Orca Themes
 
-![Saltbloom palette study](images/cover.png)
+One plugin with four app themes and four matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
 
-Saltbloom Dark pairs a deep blue-green editor with apricot highlights. Saltbloom Light pairs cream paper with fired clay. Both use sage for strings, orchid for numbers and sea glass for functions where the language exposes those tokens.
-
-## Install in Orca
+## Install
 
 In **Settings → Plugins**, open the add menu, choose **Git URL**, and paste the pinned release.
 
 ```text
-https://github.com/JakeRPeace/saltbloom.git#v1.0.0
+https://github.com/JakeRPeace/orca-themes.git#v1.1.0
 ```
 
-Install and enable Saltbloom, then follow steps 3 and 4 below.
+Install and enable **Orca Themes by Jake Peace**. In **Appearance**, choose a light theme and a dark theme. Select **System** to follow your OS. In **Terminal** settings, pick the matching palettes.
 
-### Local installation and theme selection
+For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.1.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
 
-1. If you downloaded the ZIP, unzip it first.
-2. In Settings → Plugins, open the add menu and choose Local folder. Select the saltbloom folder containing orca-plugin.json. Install and enable Saltbloom.
-3. In Appearance, assign Saltbloom Light and Saltbloom Dark to their respective modes. Choose System to follow your OS.
-4. In Terminal settings, select the matching Saltbloom themes for the light and dark palettes.
+## Fernwake
 
-The plugin contains only data and requests no capabilities. The preview illustrates the palette. Syntax highlighting varies by language and terminal programs can supply their own colors.
+Pine shadows and pale fern paper, with moss green keywords, amber types and soft mint functions.
 
-## Contrast
+![Fernwake dark and light palette study](images/fernwake.png)
 
-| Editor | Text | Lowest custom syntax color |
+## Saltbloom
+
+Deep blue-green water and warm cream paper, with apricot and clay keywords, sage strings and orchid numbers.
+
+![Saltbloom dark and light palette study](images/cover.png)
+
+## Editor contrast
+
+| Theme | Main text | Lowest custom syntax color |
 | --- | ---: | ---: |
-| Dark | 12.24:1 | 7.35:1 |
-| Light | 11.15:1 | 5.48:1 |
+| Fernwake Dark | 12.55:1 | 7.61:1 |
+| Fernwake Light | 10.86:1 | 5.61:1 |
+| Saltbloom Dark | 12.24:1 | 7.35:1 |
+| Saltbloom Light | 11.15:1 | 5.48:1 |
 
-Ratios use sRGB relative luminance on each editor background. The terminal preserves conventional ANSI black and white for programs that use them as backgrounds.
+Ratios use sRGB relative luminance on each editor background. The previews illustrate the palettes. Highlighting varies by language, and terminal programs can supply their own colors.
 
-Built against the [Orca plugin catalog](https://github.com/stablyai/orca-plugins/tree/07590d2c7bdc8c6c9299123106b9e0525656a411).
+The collection retains the original Saltbloom plugin ID and theme IDs. Built against the [Orca plugin catalog](https://github.com/stablyai/orca-plugins/tree/07590d2c7bdc8c6c9299123106b9e0525656a411).
