@@ -3,9 +3,9 @@
   "id": "saltbloom",
   "publisher": "jakerpeace",
   "name": "Orca Themes by Jake Peace",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "execution": "data",
-  "description": "Saltbloom, Fernwake, Neon Shift and Oakmoss. Four light and dark theme pairs with matching syntax and terminal colors.",
+  "description": "Velvet Hour, Neon Shift, Oakmoss, Fernwake and Saltbloom. Five light and dark theme pairs with matching editor and terminal colors.",
   "engines": {
     "orca": ">=1.4.245"
   },
@@ -50,6 +50,16 @@
         "id": "oakmoss-light",
         "title": "Oakmoss Light",
         "path": "themes/oakmoss-light.json"
+      },
+      {
+        "id": "velvet-hour-dark",
+        "title": "Velvet Hour Dark",
+        "path": "themes/velvet-hour-dark.json"
+      },
+      {
+        "id": "velvet-hour-light",
+        "title": "Velvet Hour Light",
+        "path": "themes/velvet-hour-light.json"
       }
     ],
     "terminalThemes": [
@@ -92,6 +102,16 @@
         "id": "oakmoss-light",
         "title": "Oakmoss Light",
         "path": "terminal/oakmoss-light.json"
+      },
+      {
+        "id": "velvet-hour-dark",
+        "title": "Velvet Hour Dark",
+        "path": "terminal/velvet-hour-dark.json"
+      },
+      {
+        "id": "velvet-hour-light",
+        "title": "Velvet Hour Light",
+        "path": "terminal/velvet-hour-light.json"
       }
     ]
   },
@@ -113,6 +133,10 @@
     {
       "path": "images/oakmoss.png",
       "alt": "Oakmoss dark and light editor and terminal colors"
+    },
+    {
+      "path": "images/velvet-hour.png",
+      "alt": "Velvet Hour dark and light editor and terminal palettes"
     }
   ]
 }

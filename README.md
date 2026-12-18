@@ -1,18 +1,24 @@
 # Orca Themes
 
-One plugin with eight app themes and eight matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
+One plugin with ten app themes and ten matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
 
 ## Install
 
 In **Settings → Plugins**, open the add menu, choose **Git URL**, and paste the pinned release.
 
 ```text
-https://github.com/JakeRPeace/orca-themes.git#v1.2.0
+https://github.com/JakeRPeace/orca-themes.git#v1.3.0
 ```
 
 Install and enable **Orca Themes by Jake Peace**. In **Appearance**, choose a light theme and a dark theme. Select **System** to follow your OS. In **Terminal** settings, pick the matching palettes.
 
-For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.2.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
+For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.3.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
+
+## Velvet Hour
+
+The last strip of sunset above a city just lighting up. Persimmon keywords, gold strings and lilac functions sit on midnight plum. Light mode turns the palette into mulberry ink on rose paper. Look for mint numbers and italic rose control flow in languages that support them.
+
+![Velvet Hour dark and light palette study](images/velvet-hour.png)
 
 ## Neon Shift
 
@@ -42,6 +48,8 @@ Deep blue-green water and warm cream paper, with apricot and clay keywords, sage
 
 | Theme | Main text | Lowest custom syntax color |
 | --- | ---: | ---: |
+| Velvet Hour Dark | 13.65:1 | 7.07:1 |
+| Velvet Hour Light | 12.55:1 | 5.38:1 |
 | Neon Shift Dark | 16.20:1 | 6.71:1 |
 | Neon Shift Light | 14.89:1 | 5.76:1 |
 | Oakmoss Dark | 12.08:1 | 6.67:1 |
