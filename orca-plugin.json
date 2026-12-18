@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 2,
+  "id": "saltbloom",
+  "publisher": "jakerpeace",
+  "name": "Saltbloom",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Deep tidal greens and sun-warmed paper, with apricot, sage and orchid syntax. Paired light and dark app and terminal themes.",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "saltbloom-dark",
+        "title": "Saltbloom Dark",
+        "path": "themes/saltbloom-dark.json"
+      },
+      {
+        "id": "saltbloom-light",
+        "title": "Saltbloom Light",
+        "path": "themes/saltbloom-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "saltbloom-dark",
+        "title": "Saltbloom Dark",
+        "path": "terminal/saltbloom-dark.json"
+      },
+      {
+        "id": "saltbloom-light",
+        "title": "Saltbloom Light",
+        "path": "terminal/saltbloom-light.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Saltbloom in dark and light modes with matching code and terminal samples"
+  },
+  "repository": "https://github.com/JakeRPeace/saltbloom"
+}
