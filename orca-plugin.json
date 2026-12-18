@@ -3,9 +3,9 @@
   "id": "saltbloom",
   "publisher": "jakerpeace",
   "name": "Orca Themes by Jake Peace",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "execution": "data",
-  "description": "Saltbloom pairs tidal blue with apricot. Fernwake pairs deep pine with moss and amber. Both include light and dark app, syntax and terminal palettes.",
+  "description": "Saltbloom, Fernwake, Neon Shift and Oakmoss. Four light and dark theme pairs with matching syntax and terminal colors.",
   "engines": {
     "orca": ">=1.4.245"
   },
@@ -30,6 +30,26 @@
         "id": "fernwake-light",
         "title": "Fernwake Light",
         "path": "themes/fernwake-light.json"
+      },
+      {
+        "id": "neon-shift-dark",
+        "title": "Neon Shift Dark",
+        "path": "themes/neon-shift-dark.json"
+      },
+      {
+        "id": "neon-shift-light",
+        "title": "Neon Shift Light",
+        "path": "themes/neon-shift-light.json"
+      },
+      {
+        "id": "oakmoss-dark",
+        "title": "Oakmoss Dark",
+        "path": "themes/oakmoss-dark.json"
+      },
+      {
+        "id": "oakmoss-light",
+        "title": "Oakmoss Light",
+        "path": "themes/oakmoss-light.json"
       }
     ],
     "terminalThemes": [
@@ -52,6 +72,26 @@
         "id": "fernwake-light",
         "title": "Fernwake Light",
         "path": "terminal/fernwake-light.json"
+      },
+      {
+        "id": "neon-shift-dark",
+        "title": "Neon Shift Dark",
+        "path": "terminal/neon-shift-dark.json"
+      },
+      {
+        "id": "neon-shift-light",
+        "title": "Neon Shift Light",
+        "path": "terminal/neon-shift-light.json"
+      },
+      {
+        "id": "oakmoss-dark",
+        "title": "Oakmoss Dark",
+        "path": "terminal/oakmoss-dark.json"
+      },
+      {
+        "id": "oakmoss-light",
+        "title": "Oakmoss Light",
+        "path": "terminal/oakmoss-light.json"
       }
     ]
   },
@@ -65,6 +105,14 @@
     {
       "path": "images/fernwake.png",
       "alt": "Fernwake in dark and light modes with matching code and terminal samples"
+    },
+    {
+      "path": "images/neon-shift.png",
+      "alt": "Neon Shift dark and light editor and terminal colors"
+    },
+    {
+      "path": "images/oakmoss.png",
+      "alt": "Oakmoss dark and light editor and terminal colors"
     }
   ]
 }

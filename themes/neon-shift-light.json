@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#f3e8f2",
+    "--editor-surface": "#f9eff6",
+    "--foreground": "#29172e",
+    "--input": "#b38daf",
+    "--card": "#f6ebf4",
+    "--card-foreground": "#29172e",
+    "--popover": "#fbf0f7",
+    "--popover-foreground": "#29172e",
+    "--primary": "#b20768",
+    "--primary-foreground": "#f9eff6",
+    "--secondary": "#eaddeb",
+    "--secondary-foreground": "#29172e",
+    "--muted": "#eaddeb",
+    "--muted-foreground": "#675270",
+    "--accent": "#f4cce3",
+    "--accent-foreground": "#29172e",
+    "--border": "#d7bed7",
+    "--ring": "#b20768",
+    "--sidebar-border": "#d7bed7",
+    "--sidebar-ring": "#b20768",
+    "--worktree-sidebar-border": "#d7bed7",
+    "--worktree-sidebar-ring": "#b20768",
+    "--sidebar": "#eadbec",
+    "--sidebar-foreground": "#29172e",
+    "--sidebar-primary": "#b20768",
+    "--sidebar-primary-foreground": "#f9eff6",
+    "--sidebar-accent": "#f4cce3",
+    "--sidebar-accent-foreground": "#29172e",
+    "--worktree-sidebar": "#efe1f0",
+    "--worktree-sidebar-foreground": "#29172e",
+    "--worktree-sidebar-accent": "#f4cce3",
+    "--worktree-sidebar-accent-foreground": "#29172e",
+    "--chart-1": "#b20768",
+    "--chart-2": "#006441",
+    "--chart-3": "#7131ab",
+    "--chart-4": "#865200",
+    "--chart-5": "#3159a5"
+  },
+  "tokenColors": [
+    {
+      "name": "Notes",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment",
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "#675270",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Names",
+      "scope": [
+        "variable",
+        "support.variable"
+      ],
+      "settings": {
+        "foreground": "#29172e"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#3159a5"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "variable.language"
+      ],
+      "settings": {
+        "foreground": "#b20768"
+      }
+    },
+    {
+      "name": "Control flow",
+      "scope": [
+        "keyword.control"
+      ],
+      "settings": {
+        "foreground": "#981379"
+      }
+    },
+    {
+      "name": "Operators",
+      "scope": [
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "#b20768"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": [
+        "punctuation",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "#554062"
+      }
+    },
+    {
+      "name": "Constants",
+      "scope": [
+        "constant",
+        "support.constant",
+        "variable.other.constant",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#7131ab"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": [
+        "constant.numeric",
+        "keyword.other.unit"
+      ],
+      "settings": {
+        "foreground": "#981379"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#336b05"
+      }
+    },
+    {
+      "name": "Escapes",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "#981379"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#006441"
+      }
+    },
+    {
+      "name": "Types",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#006441"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": [
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "#b20768"
+      }
+    },
+    {
+      "name": "Keys",
+      "scope": [
+        "entity.other.attribute-name",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#3159a5"
+      }
+    },
+    {
+      "name": "Decorators",
+      "scope": [
+        "meta.decorator",
+        "entity.name.function.decorator"
+      ],
+      "settings": {
+        "foreground": "#7131ab"
+      }
+    },
+    {
+      "name": "Headings",
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "#b20768",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Code",
+      "scope": [
+        "markup.inline.raw",
+        "markup.raw"
+      ],
+      "settings": {
+        "foreground": "#006441"
+      }
+    },
+    {
+      "name": "Links",
+      "scope": [
+        "markup.underline.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#3159a5",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Strong",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Emphasis",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Errors",
+      "scope": [
+        "invalid",
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#b42145"
+      }
+    },
+    {
+      "name": "Additions",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#336b05"
+      }
+    },
+    {
+      "name": "Changes",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#865200"
+      }
+    }
+  ]
+}

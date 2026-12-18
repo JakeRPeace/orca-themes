@@ -1,18 +1,30 @@
 # Orca Themes
 
-One plugin with four app themes and four matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
+One plugin with eight app themes and eight matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
 
 ## Install
 
 In **Settings → Plugins**, open the add menu, choose **Git URL**, and paste the pinned release.
 
 ```text
-https://github.com/JakeRPeace/orca-themes.git#v1.1.0
+https://github.com/JakeRPeace/orca-themes.git#v1.2.0
 ```
 
 Install and enable **Orca Themes by Jake Peace**. In **Appearance**, choose a light theme and a dark theme. Select **System** to follow your OS. In **Terminal** settings, pick the matching palettes.
 
-For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.1.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
+For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.2.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
+
+## Neon Shift
+
+Hot pink keywords and electric green functions on near-black violet. Light mode brings the same pairing to a pale orchid background with deep raspberry and emerald ink.
+
+![Neon Shift dark and light palette study](images/neon-shift.png)
+
+## Oakmoss
+
+Walnut sidebars frame an olive editor in dark mode. Light mode uses warm parchment with chestnut numbers, moss green keywords and honey accents.
+
+![Oakmoss dark and light palette study](images/oakmoss.png)
 
 ## Fernwake
 
@@ -30,6 +42,10 @@ Deep blue-green water and warm cream paper, with apricot and clay keywords, sage
 
 | Theme | Main text | Lowest custom syntax color |
 | --- | ---: | ---: |
+| Neon Shift Dark | 16.20:1 | 6.71:1 |
+| Neon Shift Light | 14.89:1 | 5.76:1 |
+| Oakmoss Dark | 12.08:1 | 6.67:1 |
+| Oakmoss Light | 10.54:1 | 5.77:1 |
 | Fernwake Dark | 12.55:1 | 7.61:1 |
 | Fernwake Light | 10.86:1 | 5.61:1 |
 | Saltbloom Dark | 12.24:1 | 7.35:1 |
