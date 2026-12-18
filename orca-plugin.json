@@ -3,9 +3,9 @@
   "id": "saltbloom",
   "publisher": "jakerpeace",
   "name": "Orca Themes by Jake Peace",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "execution": "data",
-  "description": "Velvet Hour, Neon Shift, Oakmoss, Fernwake and Saltbloom. Five light and dark theme pairs with matching editor and terminal colors.",
+  "description": "Blue Reverie, Velvet Hour, Neon Shift, Oakmoss, Fernwake and Saltbloom. Six light and dark pairs with matching editor and terminal colors.",
   "engines": {
     "orca": ">=1.4.245"
   },
@@ -60,6 +60,16 @@
         "id": "velvet-hour-light",
         "title": "Velvet Hour Light",
         "path": "themes/velvet-hour-light.json"
+      },
+      {
+        "id": "blue-reverie-dark",
+        "title": "Blue Reverie Dark",
+        "path": "themes/blue-reverie-dark.json"
+      },
+      {
+        "id": "blue-reverie-light",
+        "title": "Blue Reverie Light",
+        "path": "themes/blue-reverie-light.json"
       }
     ],
     "terminalThemes": [
@@ -112,6 +122,16 @@
         "id": "velvet-hour-light",
         "title": "Velvet Hour Light",
         "path": "terminal/velvet-hour-light.json"
+      },
+      {
+        "id": "blue-reverie-dark",
+        "title": "Blue Reverie Dark",
+        "path": "terminal/blue-reverie-dark.json"
+      },
+      {
+        "id": "blue-reverie-light",
+        "title": "Blue Reverie Light",
+        "path": "terminal/blue-reverie-light.json"
       }
     ]
   },
@@ -137,6 +157,10 @@
     {
       "path": "images/velvet-hour.png",
       "alt": "Velvet Hour dark and light editor and terminal palettes"
+    },
+    {
+      "path": "images/blue-reverie.png",
+      "alt": "Blue Reverie editor and terminal palettes in midnight indigo and porcelain"
     }
   ]
 }

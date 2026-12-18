@@ -1,18 +1,24 @@
 # Orca Themes
 
-One plugin with ten app themes and ten matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
+One plugin with twelve app themes and twelve matching terminal palettes for Orca 1.4.245 or later. Each app theme includes editor syntax colors. The plugin contains only data and requests no capabilities.
 
 ## Install
 
 In **Settings → Plugins**, open the add menu, choose **Git URL**, and paste the pinned release.
 
 ```text
-https://github.com/JakeRPeace/orca-themes.git#v1.3.0
+https://github.com/JakeRPeace/orca-themes.git#v1.4.0
 ```
 
 Install and enable **Orca Themes by Jake Peace**. In **Appearance**, choose a light theme and a dark theme. Select **System** to follow your OS. In **Terminal** settings, pick the matching palettes.
 
-For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.3.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
+For a local install, unzip [Orca-Themes.zip](https://github.com/JakeRPeace/orca-themes/releases/download/v1.4.0/Orca-Themes.zip) and use **Local folder** to select the directory containing `orca-plugin.json`.
+
+## Blue Reverie
+
+A midnight swim, shot on 35mm. Guava pink keywords, butter yellow strings and pool blue functions catch the light against deep indigo. By day, the same accents deepen to raspberry, ochre and teal on cool porcelain.
+
+![Blue Reverie dark and light palette study](images/blue-reverie.png)
 
 ## Velvet Hour
 
@@ -48,6 +54,8 @@ Deep blue-green water and warm cream paper, with apricot and clay keywords, sage
 
 | Theme | Main text | Lowest custom syntax color |
 | --- | ---: | ---: |
+| Blue Reverie Dark | 13.71:1 | 7.18:1 |
+| Blue Reverie Light | 11.68:1 | 5.59:1 |
 | Velvet Hour Dark | 13.65:1 | 7.07:1 |
 | Velvet Hour Light | 12.55:1 | 5.38:1 |
 | Neon Shift Dark | 16.20:1 | 6.71:1 |
